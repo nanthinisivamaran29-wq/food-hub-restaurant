@@ -1,0 +1,363 @@
+<link rel="stylesheet" href="astyle.css">
+<nav>
+  
+
+</nav>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Hub | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="java.js"></script>
+<body>
+
+<header>
+  <a href="index.html" class="logo">🍔 Foodie Hub</a>
+  <nav>
+    <a class="active" href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">Order</a>
+    <a href="contact.html">Contact</a>
+    
+  </nav>
+  <a class="cart-link" href="order.html">🛒 Cart <span id="cart-count">0</span></a>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="tag">WELCOME TO FOODIE HUB</span>
+    <h1>Delicious Food,<br>Happy Mood! ❤️</h1>
+    <p>Fresh, tasty and delicious food delivered straight to your door.</p>
+    <a href="menu.html" class="btn">Explore Menu →</a>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" alt="Delicious burger">
+  </div>
+</section>
+
+<section class="section">
+  <h2>Our Popular Foods 🍕</h2>
+  <p class="subtitle">Taste the happiness in every bite!</p>
+  <div class="food-grid">
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500" alt="Pizza">
+      <h3>Cheese Pizza</h3>
+      <p>₹199</p>
+      
+      <button onclick="('Cheese Pizza',199)">AddToCart</button>
+      <button onclick="buyNow('Cheese Pizza',199)">buyNow</button>
+    </div>
+    <!-- Classic Burger -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+  <h3>Classic Burger</h3>
+  <p>₹149</p>
+  <button onclick="addToCart('Classic Burger',149)">Add to Cart</button>
+  <button onclick="buyNow('Classic Burger',149)">Buy Now</button>
+</div>
+
+<!-- Italian Pasta -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=500" alt="Pasta">
+  <h3>Italian Pasta</h3>
+  <p>₹179</p>
+  <button onclick="addToCart('Italian Pasta',179)">Add to Cart</button>
+  <button onclick="buyNow('Italian Pasta',179)">Buy Now</button>
+</div>
+
+<!-- French Fries -->
+<div class="food-card">
+  <img src="https://images.themodernproper.com/production/posts/2022/Homemade-French-Fries_8.jpg?w=960&h=960&q=82&fm=jpg&fit=crop&dm=1662474181&s=50bccc38a736ef0e0a6e261ad23378f4" alt="French Fries">
+  <h3>French Fries</h3>
+  <p>₹200</p>
+  <button onclick="addToCart('French Fries',200)">Add to Cart</button>
+  <button onclick="buyNow('French Fries',200)">Buy Now</button>
+</div>
+
+<!-- Chicken Burger -->
+<div class="food-card">
+  <img src="https://jordan-bruno.github.io/brunos-burgers/images/chicken_burger.png" alt="Chicken Burger">
+  <h3>Chicken Burger</h3>
+  <p>₹180</p>
+  <button onclick="addToCart('Chicken Burger',180)">Add to Cart</button>
+  <button onclick="buyNow('Chicken Burger',180)">Buy Now</button>
+</div>
+<!-- Chicken Pizza -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Chicken Pizza">
+  <h3>Chicken Pizza</h3>
+  <p>₹250</p>
+  <button onclick="addToCart('Chicken Pizza',250)">Add to Cart</button>
+  <button onclick="buyNow('Chicken Pizza',250)">Buy Now</button>
+</div>
+
+<!-- Club Sandwich -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500" alt="Sandwich">
+  <h3>Club Sandwich</h3>
+  <p>₹120</p>
+  <button onclick="addToCart('Club Sandwich',120)">Add to Cart</button>
+  <button onclick="buyNow('Club Sandwich',120)">Buy Now</button>
+</div>
+
+<!-- Chicken Biryani -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=600" alt="Chicken Biryani">
+  <h3>Chicken Biryani</h3>
+  <p>₹220</p>
+  <button onclick="addToCart('Chicken Biryani',220)">Add to Cart</button>
+  <button onclick="buyNow('Chicken Biryani',220)">Buy Now</button>
+</div>
+
+<!-- White Sauce Pasta -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=500" alt="Pasta">
+  <h3>White Sauce Pasta</h3>
+  <p>₹180</p>
+  <button onclick="addToCart('White Sauce Pasta',180)">Add to Cart</button>
+  <button onclick="buyNow('White Sauce Pasta',180)">Buy Now</button>
+</div>
+
+<!-- Chocolate Donuts -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1527515545081-5db817172677?w=500" alt="Chocolate Donuts">
+  <h3>Chocolate Donuts</h3>
+  <p>₹100</p>
+  <button onclick="addToCart('Chocolate Donuts',100)">Add to Cart</button>
+  <button onclick="buyNow('Chocolate Donuts',100)">Buy Now</button>
+</div>
+
+<!-- Vanilla Ice Cream -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Ice Cream">
+  <h3>Vanilla Ice Cream</h3>
+  <p>₹80</p>
+  <button onclick="addToCart('Vanilla Ice Cream',80)">Add to Cart</button>
+  <button onclick="buyNow('Vanilla Ice Cream',80)">Buy Now</button>
+</div>
+
+<!-- Chocolate Cake -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Chocolate Cake">
+  <h3>Chocolate Cake</h3>
+  <p>₹150</p>
+  <button onclick="addToCart('Chocolate Cake',150)">Add to Cart</button>
+  <button onclick="buyNow('Chocolate Cake',150)">Buy Now</button>
+</div>
+
+<!-- Veg Momos -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500" alt="Momos">
+  <h3>Veg Momos</h3>
+  <p>₹110</p>
+  <button onclick="addToCart('Veg Momos',110)">Add to Cart</button>
+  <button onclick="buyNow('Veg Momos',110)">Buy Now</button>
+</div>
+
+<!-- Chocolate Pancakes -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=500" alt="Pancakes">
+  <h3>Chocolate Pancakes</h3>
+  <p>₹140</p>
+  <button onclick="addToCart('Chocolate Pancakes',140)">Add to Cart</button>
+  <button onclick="buyNow('Chocolate Pancakes',140)">Buy Now</button>
+</div>
+
+<!-- Chocolate Milkshake -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500" alt="Milkshake">
+  <h3>Chocolate Milkshake</h3>
+  <p>₹120</p>
+  <button onclick="addToCart('Chocolate Milkshake',120)">Add to Cart</button>
+  <button onclick="buyNow('Chocolate Milkshake',120)">Buy Now</button>
+</div>
+
+<!-- Chicken Fried Rice -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500" alt="Fried Rice">
+  <h3>Chicken Fried Rice</h3>
+  <p>₹180</p>
+  <button onclick="addToCart('Chicken Fried Rice',180)">Add to Cart</button>
+  <button onclick="buyNow('Chicken Fried Rice',180)">Buy Now</button>
+</div>
+
+<!-- Chicken Noodles -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500" alt="Noodles">
+  <h3>Chicken Noodles</h3>
+  <p>₹160</p>
+  <button onclick="addToCart('Chicken Noodles',160)">Add to Cart</button>
+  <button onclick="buyNow('Chicken Noodles',160)">Buy Now</button>
+</div>
+
+<!-- Masala Dosa -->
+<div class="food-card">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/MasalaDosa.jpg" alt="Masala Dosa">
+  <h3>Masala Dosa</h3>
+  <p>₹90</p>
+  <button onclick="addToCart('Masala Dosa',90)">Add to Cart</button>
+  <button onclick="buyNow('Masala Dosa',90)">Buy Now</button>
+</div>
+<!-- Soft Idli -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500" alt="Idli">
+  <h3>Soft Idli</h3>
+  <p>₹50</p>
+  <button onclick="addToCart('Soft Idli',50)">Add to Cart</button>
+  <button onclick="buyNow('Soft Idli',50)">Buy Now</button>
+</div>
+
+<!-- Chicken Shawarma -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=500" alt="Shawarma">
+  <h3>Chicken Shawarma</h3>
+  <p>₹150</p>
+  <button onclick="addToCart('Chicken Shawarma',150)">Add to Cart</button>
+  <button onclick="buyNow('Chicken Shawarma',150)">Buy Now</button>
+</div>
+
+<!-- Chicken Wings -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=500" alt="Chicken Wings">
+  <h3>Chicken Wings</h3>
+  <p>₹220</p>
+  <button onclick="addToCart('Chicken Wings',220)">Add to Cart</button>
+  <button onclick="buyNow('Chicken Wings',220)">Buy Now</button>
+</div>
+
+<!-- Veg Samosa -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" alt="Samosa">
+  <h3>Veg Samosa</h3>
+  <p>₹40</p>
+  <button onclick="addToCart('Veg Samosa',40)">Add to Cart</button>
+  <button onclick="buyNow('Veg Samosa',40)">Buy Now</button>
+</div>
+
+<!-- Spring Rolls -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500" alt="Spring Rolls">
+  <h3>Spring Rolls</h3>
+  <p>₹120</p>
+  <button onclick="addToCart('Spring Rolls',120)">Add to Cart</button>
+  <button onclick="buyNow('Spring Rolls',120)">Buy Now</button>
+</div>
+
+<!-- Hot Dog -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1612392062093-b07f9f626f0c?w=600" alt="Hot Dog">
+  <h3>Hot Dog</h3>
+  <p>₹130</p>
+  <button onclick="addToCart('Hot Dog',130)">Add to Cart</button>
+  <button onclick="buyNow('Hot Dog',130)">Buy Now</button>
+</div>
+
+<!-- Mexican Tacos -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=500" alt="Tacos">
+  <h3>Mexican Tacos</h3>
+  <p>₹170</p>
+  <button onclick="addToCart('Mexican Tacos',170)">Add to Cart</button>
+  <button onclick="buyNow('Mexican Tacos',170)">Buy Now</button>
+</div>
+
+<!-- Strawberry Donut -->
+<div class="food-card">
+  <img src="https://www.krispykreme.ie/media/catalog/product/s/i/singles_strawberry_sprinkles_td_result.png?canvas=700%3A700&fit=bounds&height=700&quality=80&width=700" alt="Strawberry Donut">
+  <h3>Strawberry Donut</h3>
+  <p>₹90</p>
+  <button onclick="addToCart('Strawberry Donut',90)">Add to Cart</button>
+  <button onclick="buyNow('Strawberry Donut',90)">Buy Now</button>
+</div>
+<!-- Chocolate Waffles -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=500" alt="Waffles">
+  <h3>Chocolate Waffles</h3>
+  <p>₹160</p>
+  <button onclick="addToCart('Chocolate Waffles',160)">Add to Cart</button>
+  <button onclick="buyNow('Chocolate Waffles',160)">Buy Now</button>
+</div>
+
+<!-- Chocolate Brownie -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500" alt="Brownie">
+  <h3>Chocolate Brownie</h3>
+  <p>₹110</p>
+  <button onclick="addToCart('Chocolate Brownie',110)">Add to Cart</button>
+  <button onclick="buyNow('Chocolate Brownie',110)">Buy Now</button>
+</div>
+
+<!-- Vanilla Cupcake -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=500" alt="Cupcake">
+  <h3>Vanilla Cupcake</h3>
+  <p>₹80</p>
+  <button onclick="addToCart('Vanilla Cupcake',80)">Add to Cart</button>
+  <button onclick="buyNow('Vanilla Cupcake',80)">Buy Now</button>
+</div>
+
+<!-- Fresh Fruit Salad -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500" alt="Fruit Salad">
+  <h3>Fresh Fruit Salad</h3>
+  <p>₹100</p>
+  <button onclick="addToCart('Fresh Fruit Salad',100)">Add to Cart</button>
+  <button onclick="buyNow('Fresh Fruit Salad',100)">Buy Now</button>
+</div>
+
+<!-- Honey Pancakes -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=500" alt="Pancakes">
+  <h3>Honey Pancakes</h3>
+  <p>₹140</p>
+  <button onclick="addToCart('Honey Pancakes',140)">Add to Cart</button>
+  <button onclick="buyNow('Honey Pancakes',140)">Buy Now</button>
+</div>
+
+<!-- Mint Lemon Cooler -->
+<div class="food-card">
+  <img src="https://images.pexels.com/photos/7259052/pexels-photo-7259052.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mojito">
+  <h3>Mint Lemon Cooler</h3>
+  <p>₹90</p>
+  <button onclick="addToCart('Mint Lemon Cooler',90)">Add to Cart</button>
+  <button onclick="buyNow('Mint Lemon Cooler',90)">Buy Now</button>
+</div>
+
+<!-- Fresh Orange Juice -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500" alt="Orange Juice">
+  <h3>Fresh Orange Juice</h3>
+  <p>₹80</p>
+  <button onclick="addToCart('Fresh Orange Juice',80)">Add to Cart</button>
+  <button onclick="buyNow('Fresh Orange Juice',80)">Buy Now</button>
+</div>
+
+<!-- Ice Cream Sundae -->
+<div class="food-card">
+  <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Ice Cream">
+  <h3>Ice Cream Sundae</h3>
+  <p>₹130</p>
+  <button onclick="addToCart('Ice Cream Sundae',130)">Add to Cart</button>
+  <button onclick="buyNow('Ice Cream Sundae',130)">Buy Now</button>
+</div>
+
+  </div>
+  <a href="menu.html" class="btn center-btn">View Full Menu</a>
+</section>
+
+<section class="offer">
+  <h2>Special Offer! 🎉</h2>
+  <p>Get 20% OFF on your first food order.</p>
+  <a href="menu.html" class="btn">Order Now</a>
+</section>
+
+<footer>
+  <p>© 2026 Foodie Hub | Made with ❤️ for Food Lovers</p>
+</footer>
+
+<script src="java.js"></script>
+</body>
+</html>

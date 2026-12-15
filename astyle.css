@@ -1,0 +1,484 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #fffaf2;
+  color: #292323;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: white;
+  box-shadow: 0 3px 12px #00000012;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #f15a24;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+nav a:hover,
+nav a.active {
+  color: #f15a24;
+}
+
+.cart-link {
+  color: #f15a24;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 8%;
+  background: linear-gradient(120deg, #fff0d5, #ffdfc5);
+  gap: 35px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.tag {
+  color: #e85d24;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin: 20px 0;
+  color: #34221c;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  max-height: 370px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #f15a24;
+  color: white;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+}
+
+.btn:hover,
+button:hover {
+  background: #c83d12;
+  transform: translateY(-2px);
+}
+
+.section {
+  padding: 55px 8%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.food-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  padding-bottom: 22px;
+  box-shadow: 0 5px 20px #00000012;
+  transition: 0.3s;
+}
+
+.food-card:hover {
+  transform: translateY(-7px);
+}
+
+.food-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.food-card h3 {
+  margin: 15px 0 8px;
+}
+
+.food-card p {
+  color: #f15a24;
+  font-weight: bold;
+  margin-bottom: 12px;
+  font-size: 19px;
+}
+
+button {
+  background: #f15a24;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.center-btn {
+  margin-top: 35px;
+}
+
+.offer {
+  text-align: center;
+  background: #ffdfb8;
+  padding: 45px 20px;
+}
+
+.offer h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.offer p {
+  margin-bottom: 22px;
+}
+
+.page-banner {
+  background: linear-gradient(120deg, #ffcf9d, #ffedc9);
+  text-align: center;
+  padding: 65px 15px;
+}
+
+.page-banner h1 {
+  font-size: 38px;
+  color: #39251d;
+  margin-bottom: 12px;
+}
+
+.page-banner p {
+  color: #6c5042;
+}
+
+.order-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  text-align: left;
+}
+
+.cart-box,
+.form-box {
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #00000012;
+}
+
+.cart-box h2,
+.form-box h2 {
+  margin-bottom: 20px;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-row button {
+  padding: 6px 12px;
+}
+
+#total {
+  color: #f15a24;
+  margin: 22px 0;
+}
+
+.clear-btn {
+  background: #555;
+}
+
+form input,
+form textarea,
+form select {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.form-box button {
+  width: 100%;
+}
+
+.about p {
+  max-width: 800px;
+  margin: 15px auto 30px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.feature {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #00000010;
+}
+
+.feature p {
+  margin: 15px auto 0;
+}
+
+.contact-section p {
+  margin: 12px 0;
+}
+
+.contact-section .form-box {
+  max-width: 550px;
+  margin: 25px auto;
+}
+
+#order-message,
+#contact-message {
+  margin-top: 15px;
+  color: #168044;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  background: #30231e;
+  color: white;
+  margin-top: 25px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 5%;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 45px 6%;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .order-section {
+    grid-template-columns: 1fr;
+  }
+
+  .page-banner h1 {
+    font-size: 29px;
+  }
+}
+
+@media (max-width: 480px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .section {
+    padding: 40px 5%;
+  }
+
+  .cart-row {
+    flex-wrap: wrap;
+  }
+}
+.my-orders-btn {
+    background: #f15a24;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.my-orders-btn:hover {
+    background: #d94312;
+}
+/* Professional UPI Payment */
+
+.upi-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.10);
+    margin-top: 20px;
+}
+
+.upi-card h2 {
+    color: #f15a24;
+    margin-bottom: 10px;
+}
+
+.upi-apps {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.upi-apps button {
+    padding: 12px 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #fff7f2;
+    color: #333;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.upi-apps button:hover {
+    background: #f15a24;
+    color: white;
+}
+
+.qr-box {
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px dashed #f15a24;
+    border-radius: 15px;
+    width: fit-content;
+}
+
+.qr-placeholder {
+    width: 150px;
+    height: 150px;
+    background: repeating-conic-gradient(#222 0% 25%, white 0% 50%) 50% / 18px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #f15a24;
+    font-weight: bold;
+    text-shadow: 0 0 4px white;
+}
+
+.demo-note {
+    color: #888;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+#upi-amount {
+    color: #16a05d;
+    margin: 15px;
+}
+
+#payment-success {
+    background: #eafff2;
+    color: #16834b;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.quantity-controls button {
+    background: #f15a24;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.quantity-controls span {
+    font-size: 18px;
+    font-weight: bold;
+}
